@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "image": "https://i.ibb.co.com/27m77XM5/1.jpg",
+        "model": "R15 V4",
+        "company": "Yamaha",
+        "price": 430000,
+        "type": "Sports"
+    },
+    {
+        "id": 2,
+        "image": "https://i.ibb.co.com/CpQ7H0DY/2.jpg",
+        "model": "CBR250R",
+        "company": "Honda",
+        "price": 550000,
+        "type": "Sports"
+    },
+    {
+        "id": 3,
+        "image": "https://i.ibb.co.com/pjyByCKB/3.jpg",
+        "model": "Duke 390",
+        "company": "KTM",
+        "price": 690000,
+        "type": "Sports"
+    },
+    {
+        "id": 4,
+        "image": "https://i.ibb.co.com/938Z0m61/4.png",
+        "model": "Gixxer SF",
+        "company": "Suzuki",
+        "price": 280000,
+        "type": "Sports"
+    },
+    {
+        "id": 5,
+        "image": "https://i.ibb.co.com/VYrLmG6f/5.jpg",
+        "model": "XPulse 200",
+        "company": "Hero",
+        "price": 350000,
+        "type": "Offroading"
+    },
+    {
+        "id": 6,
+        "image": "https://i.ibb.co.com/Q3g7PpgZ/6.jpg",
+        "model": "Adventure 390",
+        "company": "KTM",
+        "price": 1050000,
+        "type": "Offroading"
+    },
+    {
+        "id": 7,
+        "image": "https://i.ibb.co.com/5g12M01k/7.jpg",
+        "model": "Pulsar NS200",
+        "company": "Bajaj",
+        "price": 320000,
+        "type": "Sports"
+    },
+    {
+        "id": 8,
+        "image": "https://i.ibb.co.com/j9zgrYzb/8.jpg",
+        "model": "Himalayan",
+        "company": "Royal Enfield",
+        "price": 750000,
+        "type": "Offroading"
+    },
+    {
+        "id": 9,
+        "image": "https://i.ibb.co.com/wFWLzQvq/9.jpg",
+        "model": "CB500X",
+        "company": "Honda",
+        "price": 1250000,
+        "type": "Adventure"
+    },
+    {
+        "id": 10,
+        "image": "https://i.ibb.co.com/G43SxC9W/10.jpg",
+        "model": "RC 200",
+        "company": "KTM",
+        "price": 480000,
+        "type": "Sports"
+    },
+    {
+        "id": 11,
+        "image": "https://i.ibb.co.com/XxkLYrzc/11.jpg",
+        "model": "FZ-S V3",
+        "company": "Yamaha",
+        "price": 290000,
+        "type": "Street"
+    },
+    {
+        "id": 12,
+        "image": "https://i.ibb.co.com/MQ2k68w/12.jpg",
+        "model": "V-Strom 650",
+        "company": "Suzuki",
+        "price": 1800000,
+        "type": "Adventure"
+    },
+    {
+        "id": 13,
+        "image": "https://i.ibb.co.com/RkBfD4mW/13.jpg",
+        "model": "Apache RTR 200 4V",
+        "company": "TVS",
+        "price": 310000,
+        "type": "Sports"
+    },
+    {
+        "id": 14,
+        "image": "https://i.ibb.co.com/svxVcNT2/14.jpg",
+        "model": "Ninja 400",
+        "company": "Kawasaki",
+        "price": 1550000,
+        "type": "Sports"
+    },
+    {
+        "id": 15,
+        "image": "https://i.ibb.co.com/rKsMCFq5/15.jpg",
+        "model": "CRF250L",
+        "company": "Honda",
+        "price": 620000,
+        "type": "Offroading"
+    }
+]
